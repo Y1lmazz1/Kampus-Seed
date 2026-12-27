@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Kampüs Seed",
+    "slug": "kampus-seed-notlar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2b4847"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Ders notu ve tahta fotoğrafı çekmek için kamera erişimi gereklidir.",
+        "NSPhotoLibraryUsageDescription": "Galeriden ders materyali görseli seçmek için izin gereklidir.",
+        "NSLocationWhenInUseUsageDescription": "Notlara kampüs/kütüphane konumu eklemek için konum erişimi gereklidir."
+      }
+    },
+    "android": {
+      "package": "com.kampus.seednotlar",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Galeriden ders materyali görseli seçmek için izin gereklidir.",
+          "cameraPermission": "Tahta veya defter fotoğrafı çekmek için kamera izni gereklidir."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Nota kampüs konumunu eklemek için konum izni gereklidir."
+        }
+      ]
+    ]
+  }
+}
